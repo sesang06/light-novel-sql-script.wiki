@@ -1,0 +1,2 @@
+0 */3 * * * /usr/bin/python3 /home/sesang06/light-novel-sql-script/bookcrawler.py >> /home/sesang06/cron.log 2>&1
+0 */3 * * * /usr/bin/python3 /home/sesang06/light-novel-sql-script/comic_crawler.py >> /home/sesang06/cron_comic.log 2>&1
